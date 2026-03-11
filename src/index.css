@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%; /* Fundo quase branco neutro */
+    --foreground: 178 62% 10%; /* Texto verde tea muito escuro */
+
+    --card: 0 0% 100%;
+    --card-foreground: 178 62% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 178 62% 10%;
+
+    /* Primary: Odontonova Dark Teal — #0C3332 -> HSL(178, 62%, 12%) */
+    --primary: 178 62% 12%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary: Cinza claro elegante da logo — #D9D9D9 */
+    --secondary: 0 0% 85%;
+    --secondary-foreground: 178 62% 12%;
+
+    --muted: 0 0% 94%;
+    --muted-foreground: 178 15% 45%;
+
+    /* Accent: Dourado/Bege Premium para detalhes — #C5A47E */
+    --accent: 33 41% 63%;
+    --accent-foreground: 178 62% 12%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 88%;
+    --input: 0 0% 94%;
+    --ring: 178 62% 12%;
+
+    --radius: 0.75rem;
+
+    /* Success: Verde odontológico */
+    --success: 160 84% 39%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning: Dourado vivo */
+    --warning: 35 90% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Info */
+    --info: 200 80% 45%;
+    --info-foreground: 0 0% 100%;
+
+    /* Gradients - Odontonova Teal */
+    --gradient-primary: linear-gradient(135deg, hsl(178 62% 12%) 0%, hsl(178 50% 20%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(33 41% 63%) 0%, hsl(33 41% 70%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(12 51 50 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(12 51 50 / 0.1), 0 2px 4px -2px rgb(12 51 50 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(12 51 50 / 0.1), 0 4px 6px -4px rgb(12 51 50 / 0.1);
+
+    /* Sidebar - Odontonova Teal elegante */
+    --sidebar-background: 178 62% 10%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 33 41% 63%; /* Dourado */
+    --sidebar-primary-foreground: 178 62% 10%;
+    --sidebar-accent: 178 50% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 178 50% 18%;
+    --sidebar-ring: 33 41% 63%;
+  }
+
+  :root.dark {
+    --background: 178 62% 6%;
+    --foreground: 0 0% 90%;
+
+    --card: 178 62% 8%;
+    --card-foreground: 0 0% 90%;
+
+    --popover: 178 62% 8%;
+    --popover-foreground: 0 0% 90%;
+
+    /* Primary: Dourado para Dark Mode para legibilidade */
+    --primary: 33 41% 63%;
+    --primary-foreground: 178 62% 8%;
+    
+    /* Secondary */
+    --secondary: 178 30% 20%;
+    --secondary-foreground: 0 0% 90%;
+
+    --muted: 178 30% 15%;
+    --muted-foreground: 178 15% 60%;
+
+    /* Accent */
+    --accent: 178 30% 20%;
+    --accent-foreground: 33 41% 63%;
+
+    --destructive: 0 60% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 178 30% 20%;
+    --input: 178 30% 20%;
+    --ring: 33 41% 63%;
+
+    /* Sidebar - Dark mantém consistência */
+    --sidebar-background: 178 62% 7%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 33 41% 63%;
+    --sidebar-primary-foreground: 178 62% 7%;
+    --sidebar-accent: 178 40% 15%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 178 40% 15%;
+    --sidebar-ring: 33 41% 63%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
